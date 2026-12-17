@@ -1,7 +1,7 @@
 {
-  "versionCode": 1182,
-  "versionName": "1.20.2",
-  "url": "https://github.com/zhangtao103239/itv-dist/releases/download/v1.20.2/itv-1.20.2.apk.enc",
-  "notes": "新增：频道缓存/断网可用、网络恢复自动重试、失败源记忆跳过、收藏与最近观看分组、遥控器数字选台、INFO 播放信息、绿色键画面比例；优化：直播缓冲与解码降级、更新包流式解密+SHA256 校验",
-  "sha256": "9847b7c5ee7a9cbb152eaa680a2ab8a2baefb144da81265164b5c9fe7873aa92"
+  "versionCode": 1183,
+  "versionName": "1.20.3",
+  "url": "https://github.com/zhangtao103239/itv-dist/releases/download/v1.20.3/itv-1.20.3.apk.enc",
+  "notes": "新增：TV 首页空闲后台探测频道源（远端清单超过3天未更新触发）与自动排序、可选上传远端；文档同步更新",
+  "sha256": "207aedb8b9281a0fcc5cf35400f6fdcf314221e57f54efb25ab9b9e8ddaf3507"
 }
