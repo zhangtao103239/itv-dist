@@ -1,6 +1,7 @@
 {
-  "versionCode": 1181,
-  "versionName": "1.20.1",
-  "url": "https://github.com/zhangtao103239/itv-dist/releases/download/v1.20.1/itv-1.20.1.apk.enc",
-  "notes": "代码优化：播放器复用换台更快；修复首页后台出声；修复网络连接泄漏与协程取消；更新器兼容 Android 4.4 TLS；统一 MD5 实现"
+  "versionCode": 1182,
+  "versionName": "1.20.2",
+  "url": "https://github.com/zhangtao103239/itv-dist/releases/download/v1.20.2/itv-1.20.2.apk.enc",
+  "notes": "新增：频道缓存/断网可用、网络恢复自动重试、失败源记忆跳过、收藏与最近观看分组、遥控器数字选台、INFO 播放信息、绿色键画面比例；优化：直播缓冲与解码降级、更新包流式解密+SHA256 校验",
+  "sha256": "9847b7c5ee7a9cbb152eaa680a2ab8a2baefb144da81265164b5c9fe7873aa92"
 }
